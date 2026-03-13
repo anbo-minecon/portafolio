@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Adanies Basilio - Desarrollador Full Stack">
+    <link rel="icon" href="img/logo.png" type="image/svg+xml">
+    <title>Adanies Basilio | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Efecto de partículas de fondo -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-terminal">
+                        <span class="prompt">$</span>
+                        <span class="cursor-blink">_</span>
+                    </div>
+                    <span class="logo-text">adanies<span class="text-accent">.dev</span></span>
+                </div>
+                <nav id="nav">
+                    <a href="#inicio" class="nav-link active">
+                        <span class="nav-number">01.</span> inicio
+                    </a>
+                    <a href="#sobre-mi" class="nav-link">
+                        <span class="nav-number">02.</span> sobre_mí
+                    </a>
+                    <a href="#habilidades" class="nav-link">
+                        <span class="nav-number">03.</span> habilidades
+                    </a>
+                    <a href="#proyectos" class="nav-link">
+                        <span class="nav-number">04.</span> proyectos
+                    </a>
+                    <a href="#experiencia" class="nav-link">
+                        <span class="nav-number">05.</span> experiencia
+                    </a>
+                    <a href="#estudios" class="nav-link">
+                        <span class="nav-number">06.</span> estudios
+                    </a>
+                    <a href="#contacto" class="nav-link">
+                        <span class="nav-number">07.</span> contacto
+                    </a>
+                </nav>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Inicio -->
+        <section id="inicio">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="terminal-text">
+                            <span class="terminal-prompt">~/adanies-portfolio $</span>
+                            <span class="typing-text">cat welcome.txt</span>
+                        </div>
+                        <p class="greeting">Hola, mi nombre es</p>
+                        <h1>Adanies Basilio<span class="cursor">|</span></h1>
+                        <h2>&lt;<span class="text-accent">Desarrollador Full Stack</span> /&gt;</h2>
+                        <p class="hero-description">
+                            Construyo experiencias digitales excepcionales. Especializado en 
+                            desarrollo web moderno, creando soluciones que combinan diseño limpio 
+                            con código eficiente.
+                        </p>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">1+</span>
+                                <span class="stat-label">Años de experiencia</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Proyectos completados</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Satisfacción</span>
+                            </div>
+                        </div>
+                        <div class="hero-buttons">
+                            <a href="#contacto" class="btn btn-primary">
+                                <span class="btn-text">Contáctame</span>
+                                <span class="btn-icon">→</span>
+                            </a>
+                            <a href="#proyectos" class="btn btn-secondary">
+                                <span class="btn-text">Ver proyectos</span>
+                                <span class="btn-icon">↓</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-frame">
+                            <div class="code-decoration top-left">
+                                <span class="bracket">{</span>
+                            </div>
+                            <div class="code-decoration bottom-right">
+                                <span class="bracket">}</span>
+                            </div>
+                            <img src="img/adanies.png" alt="Adanies Basilio" class="profile-img">
+                            <div class="image-border"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="section-number">02.</span> Sobre mí</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="code-block">
+                            <div class="code-header">
+                                <span class="code-dot red"></span>
+                                <span class="code-dot yellow"></span>
+                                <span class="code-dot green"></span>
+                                <span class="code-title">sobre_mi.js</span>
+                            </div>
+                            <div class="code-content">
+                                <pre><code><span class="code-keyword">const</span> <span class="code-variable">desarrollador</span> = {
+  <span class="code-property">nombre</span>: <span class="code-string">"Adanies Basilio"</span>,
+  <span class="code-property">ubicacion</span>: <span class="code-string">"Colombia"</span>,
+  <span class="code-property">rol</span>: <span class="code-string">"Diseñador UX/UI"</span>,
+  <span class="code-property">codigo</span>: [<span class="code-string">"JavaScript"</span>, <span class="code-string">"PHP"</span>, <span class="code-string">"Java"</span>],
+  <span class="code-property">tecnologias</span>: {
+    <span class="code-property">frontend</span>: [<span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"JavaScript"</span>],
+    <span class="code-property">backend</span>: [<span class="code-string">"PHP"</span>, <span class="code-string">"MySQL"</span>, <span class="code-string">"Java"</span>],
+    <span class="code-property">herramientas</span>: [<span class="code-string">"Git"</span>, <span class="code-string">"VS Code"</span>, <span class="code-string">"ngrok"</span>]
+  },
+  <span class="code-property">pasiones</span>: [<span class="code-string">"Código limpio"</span>, <span class="code-string">"UX/UI"</span>, <span class="code-string">"Innovación"</span>]
+};
+</code></pre>
+                            </div>
+                        </div>
+                        <div class="about-cards">
+                            <div class="mini-card">
+                                <div class="card-icon-small">💡</div>
+                                <h4>Misión</h4>
+                                <p>Desarrollar aplicaciones que resuelvan problemas reales con código limpio y eficiente.</p>
+                            </div>
+                            <div class="mini-card">
+                                <div class="card-icon-small">🎯</div>
+                                <h4>Visión</h4>
+                                <p>Ser un desarrollador reconocido creando soluciones innovadoras que impacten positivamente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Habilidades -->
+        <section id="habilidades">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="section-number">03.</span> Habilidades & Stack</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="16 18 22 12 16 6"/>
+                                    <polyline points="8 6 2 12 8 18"/>
+                                </svg>
+                            </div>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5</span>
+                                    <span class="skill-level">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">CSS3 / SASS</span>
+                                    <span class="skill-level">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-level">50%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">React / Vue</span>
+                                    <span class="skill-level">40%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 40%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                                    <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+                                </svg>
+                            </div>
+                            <h3>Backend Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">PHP</span>
+                                    <span class="skill-level">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MySQL / PostgreSQL</span>
+                                    <span class="skill-level">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-level">78%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 78%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">API REST</span>
+                                    <span class="skill-level">50%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 50%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                                </svg>
+                            </div>
+                            <h3>Tools & Others</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <span class="skill-level">60%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code</span>
+                                    <span class="skill-level">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">ngrok</span>
+                                    <span class="skill-level">50%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Figma / Design</span>
+                                    <span class="skill-level">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Proyectos -->
+        <section id="proyectos">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="section-number">04.</span> Proyectos destacados</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card featured">
+                        <div class="project-number">01</div>
+                        <div class="project-image">
+                            <img src="img/invitrosoft.png" alt="Invitrosoft">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://invitrosoft.infinityfreeapp.com/invitrosoft/" class="overlay-btn" target="_blank">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                            <polyline points="15 3 21 3 21 9"/>
+                                            <line x1="10" y1="14" x2="21" y2="3"/>
+                                        </svg>
+                                    </a>
+                                    <a href="#" class="overlay-btn">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Featured Project</div>
+                            <h3>Invitrosoft</h3>
+                            <div class="project-description">
+                                <p>Sistema de gestión especializado en micropropagación vegetal. Permite registrar plantas, procesos de cultivo, usuarios y reactivos. Ofrece trazabilidad completa, reportes automáticos y visualización de datos mediante gráficos para control total de laboratorios in vitro.</p>
+                            </div>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>phpMailer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-number">02</div>
+                        <div class="project-image">
+                            <img src="img/ecoferia.png" alt="Ecoferia">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://ecoferia.infinityfreeapp.com/ecoferia/" class="overlay-btn" target="_blank">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                            <polyline points="15 3 21 3 21 9"/>
+                                            <line x1="10" y1="14" x2="21" y2="3"/>
+                                        </svg>
+                                    </a>
+                                    <a href="#" class="overlay-btn">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Web Application</div>
+                            <h3>Ecoferia (Biotrack)</h3>
+                            <div class="project-description">
+                                <p>Plataforma digital para gestionar proyectos de ferias mediante códigos QR. Los administradores publican stands y los visitantes acceden a la información de cada proyecto de forma rápida y organizada.</p>
+                            </div>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>QR System</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-number">03</div>
+                        <div class="project-image">
+                            <img src="img/rutikas.png" alt="Rutikas">
+                            <div class="project-overlay">
+                                <div class="overlay-content">
+                                    <a href="https://rutikas.fwh.is/" class="overlay-btn" target="_blank">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                            <polyline points="15 3 21 3 21 9"/>
+                                            <line x1="10" y1="14" x2="21" y2="3"/>
+                                        </svg>
+                                    </a>
+                                    <a href="#" class="overlay-btn">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Maps Integration</div>
+                            <h3>Rutikas</h3>
+                            <div class="project-description">
+                                <p>Sistema web para gestión y visualización de rutas de transporte con Google Maps. Los administradores configuran recorridos y los usuarios consultan trayectorias, paradas y destinos de forma interactiva.</p>
+                            </div>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>Google Maps API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Experiencia / Timeline -->
+        <section id="experiencia">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="section-number">05.</span> Experiencia</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2025 - 2025</div>
+                            <h3>Full Stack Developer</h3>
+                            <h4>Servicio Nacional de Aprendizaje</h4>
+                            <p>Desarrollo de plataforma web para la gestión de eventos realizados en la Ecoferia
+                                SENA. Implementación de funcionalidades para administración de stands, registro de visitantes y generación de 
+                                reportes. Integración de sistemas QR para acceso rápido a información de proyectos.</p>
+                            </p>
+                            <div class="timeline-tags">
+                                <span>PHP</span>
+                                <span>JavaScript</span>
+                                <span>MySQL</span>
+                                <span>QRservice</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2025 - 2026</div>
+                            <h3>Full Stack Developer</h3>
+                            <h4>Proyectos Personales</h4>
+                            <p>Desarrollo de sistemas agroempresarial encargado del control de datos
+                                en granjas ya sean pequeñas o grandes. Implementación de funcionalidades 
+                                para administración de cultivos, registro de procesos, registro de animales 
+                                y generación de reportes.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2026 - 2026</div>
+                            <h3>Full Stack Developer</h3>
+                            <h4>business project</h4>
+                            <p>Sistema de escritorio desarrollado estructuradamente para el control y seguimiento
+                                de datos y horas trabajadas de empleados en una empresa. Implementación de copias de seguridad,
+                                diariamente y bitacoras para el mejor funcionamiento
+                            </p>
+                            <div class="timeline-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>SqlLite</span>
+                                <span>PHP</span>
+                                <span>Electron</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Estudios -->
+        <section id="estudios">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="section-number">06.</span> Estudios</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Filtros de nivel educativo -->
+                <!-- Filtros -->
+                <div class="edu-filters">
+                    <button class="edu-filter-btn active" data-filter="all">
+                        Todos <span class="edu-count">12</span>
+                    </button>
+                    <button class="edu-filter-btn" data-filter="basica">
+                        <span class="edu-badge basica">B</span> Básica <span class="edu-count">1</span>
+                    </button>
+                    <button class="edu-filter-btn" data-filter="media">
+                        <span class="edu-badge media">M</span> Media <span class="edu-count">1</span>
+                    </button>
+                    <button class="edu-filter-btn" data-filter="tecnica">
+                        <span class="edu-badge tecnica">T</span> Técnica <span class="edu-count">4</span>
+                    </button>
+                    <button class="edu-filter-btn" data-filter="tecnologo">
+                        <span class="edu-badge tecnologo">Tg</span> Tecnólogo <span class="edu-count">1</span>
+                    </button>
+                    <button class="edu-filter-btn" data-filter="curso">
+                        <span class="edu-badge curso">C</span> Cursos <span class="edu-count">6</span>
+                    </button>
+                </div>
+
+                <div class="edu-grid">
+
+                    <!-- ===== BÁSICA (1) ===== -->
+                    <div class="edu-card" data-level="basica">
+                        <div class="edu-level-tag basica">Educación Básica</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/inst-basica.png" alt="Institución Educativa" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback">📚</div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">Inslurva</h3>
+                                <span class="edu-year">20013 – 2017</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Formación en competencias básicas de lectura, escritura, matemáticas y ciencias naturales. Base fundamental del proceso académico desarrollando habilidades cognitivas y valores ciudadanos.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">Certificado</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-basica.png" alt="Certificado Básica" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== MEDIA (1) ===== -->
+                    <div class="edu-card" data-level="media">
+                        <div class="edu-level-tag media">Educación Media</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/inst-media.png" alt="Bachillerato" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback">📖</div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">INETED</h3>
+                                <span class="edu-year">2017 – 2023</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Bachillerato académico con énfasis en ciencias y tecnología. Desarrollo de pensamiento crítico, análisis y resolución de problemas aplicados a contextos reales.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">Diploma Bachiller</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-media.png" alt="Diploma Bachiller" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== TÉCNICA (3) ===== -->
+                    <div class="edu-card" data-level="tecnica">
+                        <div class="edu-level-tag tecnica">Formación Técnica</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/sena.png" alt="SENA" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback"></div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">SENA</h3>
+                                <span class="edu-year">2024 – 2024</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Curso enfocado en el análisis y transformación de datos para crear reportes interactivos y dashboards dinámicos utilizando Power BI, facilitando la toma de decisiones basada en información clara y visual.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">Certificado Técnico</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-tecnica-1.png" alt="Certificado Técnico en Sistemas" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="tecnica">
+                        <div class="edu-level-tag tecnica">Formación Técnica</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/sena.png" alt="SENA" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback"></div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">SENA</h3>
+                                <span class="edu-year">2025 – 2025</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Formación orientada al fortalecimiento de comunidades mediante la planificación participativa, gestión de proyectos y desarrollo sostenible para mejorar la calidad de vida y el trabajo colectivo.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">Certificado Técnico</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-tecnica-2.png" alt="Certificado Técnico Programación" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="tecnica">
+                        <div class="edu-level-tag tecnica">Formación Técnica</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/sena.png" alt="SENA" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback"></div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">SENA</h3>
+                                <span class="edu-year">2025</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Curso enfocado en la comprensión y validación de principios básicos de ciberseguridad, incluyendo protección de datos, gestión de riesgos y buenas prácticas para prevenir amenazas digitales.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">Certificado Técnico</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-tecnica-3.png" alt="Certificado Técnico Multimedia" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="tecnica">
+                        <div class="edu-level-tag tecnica">Formación Técnica</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/sena.png" alt="SENA" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback"></div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">SENA</h3>
+                                <span class="edu-year">2025</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Formación enfocada en la creación de aplicaciones y sitios web dinámicos utilizando PHP, integrando bases de datos y buenas prácticas de programación backend.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">Certificado Técnico</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-tecnica-4.png" alt="Certificado Técnico Especialidad" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== CURSOS (5) ===== -->
+                    <div class="edu-card" data-level="curso">
+                        <div class="edu-level-tag curso">Curso</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/jovenes_programadores.png" alt="Jóvenes Programadores" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">Jóvenes Programadores</h3>
+                                <span class="edu-year">2024</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Curso básico orientado al aprendizaje de la estructura y creación de páginas web mediante HTML5, comprendiendo etiquetas, elementos y buenas prácticas para el desarrollo web inicial.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">🏅 Certificado</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-curso-1.png" alt="Certificado JavaScript" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="curso">
+                        <div class="edu-level-tag curso">Curso</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/jovenes_programadores.png" alt="Jóvenes Programadores" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">Jóvenes Programadores</h3>
+                                <span class="edu-year">2024</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Curso introductorio enfocado en los fundamentos de JavaScript, incluyendo variables, funciones, estructuras de control y manipulación básica del DOM para crear páginas web interactivas.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">🏅 Certificado</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-curso-2.png" alt="Certificado UX/UI" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="curso">
+                        <div class="edu-level-tag curso">Curso</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/jovenes_programadores.png" alt="Jóvenes Programadores" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">Jóvenes Programadores</h3>
+                                <span class="edu-year">2024</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Curso básico orientado al aprendizaje de la sintaxis y fundamentos de Python, incluyendo variables, estructuras de control y funciones para el desarrollo de programas sencillos.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">🏅 Certificado</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-curso-3.png" alt="Certificado Git" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="curso">
+                        <div class="edu-level-tag curso">Curso</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/IBM.png" alt="IBM" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">IBM</h3>
+                                <span class="edu-year">2025</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Formación orientada al desarrollo de competencias digitales esenciales, con énfasis en la protección de datos, uso seguro de herramientas tecnológicas y buenas prácticas en entornos digitales, respaldada por IBM.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">🏅 Certificado</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-curso-4.png" alt="Certificado PHP MySQL" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="curso">
+                        <div class="edu-level-tag curso">Curso</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/sena.png" alt="Google" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback"></div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">SENA</h3>
+                                <span class="edu-year">2025</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">“Certificado que acredita la participación en la iniciativa Soluciones Digitales desde la Formación, donde se desarrollaron proyectos tecnológicos en el programa de Servicio Nacional de Aprendizaje, aplicando conocimientos en análisis, desarrollo e implementación de soluciones de software dentro de los proyectos ADSO 2877050 y 2877061.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">🏅 Certificado</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-curso-5.png" alt="Certificado Marketing Digital" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-level="curso">
+                        <div class="edu-level-tag curso">Curso</div>
+                        <div class="edu-header">
+                            <div class="edu-institute-logo">
+                                <img src="img/aws.png" alt="AWS" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                                <div class="edu-logo-fallback"></div>
+                            </div>
+                            <div class="edu-info">
+                                <h3 class="edu-title">AWS Educate</h3>
+                                <span class="edu-year">2024</span>
+                            </div>
+                        </div>
+                        <p class="edu-description">Curso introductorio sobre los principios de la computación en la nube, servicios básicos y arquitectura de AWS, orientado a comprender cómo desplegar y gestionar recursos en la nube.</p>
+                        <div class="edu-certificate">
+                            <div class="certificate-label">🏅 Certificado</div>
+                            <div class="certificate-img-wrapper">
+                                <img src="img/cert-curso-6.png" alt="Certificado AWS" class="cert-img" onerror="this.parentElement.classList.add('cert-placeholder')">
+                                <div class="cert-overlay"><span>🔍 Ver certificado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /edu-grid -->
+            </div>
+        </section>
+
+        <!-- Modal para ver certificado ampliado -->
+        <div id="cert-modal" class="cert-modal-overlay" role="dialog" aria-modal="true">
+            <div class="cert-modal-box">
+                <button class="cert-modal-close" id="cert-modal-close" aria-label="Cerrar">✕</button>
+                <img id="cert-modal-img" src="" alt="Certificado">
+            </div>
+        </div>
+
+        <!-- Sección Contacto -->
+        <section id="contacto">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="section-number">07.</span> Conecta conmigo</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info-side">
+                        <div class="terminal-contact">
+                            <div class="terminal-header">
+                                <span class="terminal-dot red"></span>
+                                <span class="terminal-dot yellow"></span>
+                                <span class="terminal-dot green"></span>
+                                <span class="terminal-title">contacto.sh</span>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="terminal-line">
+                                    <span class="terminal-prompt">$</span>
+                                    <span class="terminal-command">cat contacto.txt</span>
+                                </div>
+                                <div class="contact-item-terminal">
+                                    <span class="terminal-key">email:</span>
+                                    <a href="/cdn-cgi/l/email-protection#e48580858a8d81978685978d888d8ba48389858d88ca878b89" class="terminal-value"><span class="__cf_email__" data-cfemail="117075707f787462737062787d787e51767c70787d3f727e7c">[email&#160;protected]</span></a>
+                                </div>
+                                <div class="contact-item-terminal">
+                                    <span class="terminal-key">telefono:</span>
+                                    <span class="terminal-value">+57 322 6908514</span>
+                                </div>
+                                <div class="contact-item-terminal">
+                                    <span class="terminal-key">github:</span>
+                                    <a href="https://github.com/anbo-minecon" class="terminal-value">github.com/anbo-minecon</a>
+                                </div>
+                                <div class="contact-item-terminal">
+                                    <span class="terminal-key">linkedin:</span>
+                                    <a href="https://www.linkedin.com/in/adanies-basilio-49251a3b2/" class="terminal-value">linkedin.com/in/adanies-basilio</a>
+                                </div>
+                                <div class="terminal-line">
+                                    <span class="terminal-prompt">$</span>
+                                    <span class="cursor-blink-terminal">_</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="https://github.com/anbo-minecon" class="social-link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/adanies-basilio-49251a3b2/" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="/cdn-cgi/l/email-protection#d0b1b4b1beb9b5a3b2b1a3b9bcb9bf90b7bdb1b9bcfeb3bfbd" class="social-link" aria-label="Email">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                                </svg>
+                                <span>Email</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-side">
+                        <form class="contact-form">
+                            <div class="form-header">
+                                <h3>Envíame un mensaje</h3>
+                                <p>¿Tienes un proyecto en mente? Trabajemos juntos</p>
+                            </div>
+                            <div class="form-group">
+                                <label for="name">Nombre</label>
+                                <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Asunto</label>
+                                <input type="text" id="subject" name="subject" placeholder="Asunto del mensaje" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" name="message" placeholder="Tu mensaje..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span class="btn-text">Enviar mensaje</span>
+                                <span class="btn-icon">→</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <span class="prompt">$</span>
+                        <span>adanies.dev</span>
+                    </div>
+                    <p class="footer-quote">// Construyendo el futuro, una línea de código a la vez</p>
+                </div>
+                <div class="footer-right">
+                    <p>&copy; 2024 Adanies Basilio. Hecho con <span class="heart">❤️</span> y mucho <span class="coffee">☕</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- EmailJS SDK (para envío de formulario) -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/build.min.js"></script>
+    <script>
+        emailjs.init("YOUR_EMAILJS_USER_ID");
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
